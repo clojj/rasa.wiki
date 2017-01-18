@@ -1,5 +1,5 @@
 ### seq the lense-setter in Directivs.hs ?
-#20
+issue 20
 
 ### startup / shutdown extension similar to this (from slate extension)
 
