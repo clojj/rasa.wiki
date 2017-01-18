@@ -5,6 +5,6 @@
     ghcLexer :: Action ()
     ghcLexer= do
         onInit startLexer
-        on... lex
+        onEvent lex
         onExit shutdownLexer
 ```
